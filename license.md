@@ -259,6 +259,6 @@ footprint first.
 
 ---
 
-*text-to-speech-for-windows · Updated 2026-12-16 · Shared under the MIT License*
+*text-to-speech-for-windows · Updated 2026-12-17 · Shared under the MIT License*
 
-<!-- rev 2026-12-16 -->
+<!-- rev 2026-12-17 -->
